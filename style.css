@@ -1,0 +1,22 @@
+body {
+  background: radial-gradient(circle, #061a2e, #020d18);
+  color: white;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+video {
+  width: 90%;
+  max-width: 360px;
+  border-radius: 15px;
+  border: 3px solid #00bfff;
+  margin: 15px 0;
+}
+
+.result {
+  font-size: 34px;
+  font-weight: bold;
+  color: #ffd700;
+  text-shadow: 0 0 12px gold;
+  margin-top: 20px;
+}
